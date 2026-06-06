@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Website</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">MyWebsite</div>
+      <ul class="nav-links">
+        <li><a href="#home">홈</a></li>
+        <li><a href="#about">소개</a></li>
+        <li><a href="#services">서비스</a></li>
+        <li><a href="#contact">연락처</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger">&#9776;</button>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h1>안녕하세요, 반갑습니다!</h1>
+      <p>간단하고 아름다운 정적 웹페이지입니다.</p>
+      <a href="#about" class="btn">더 알아보기</a>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section about">
+    <div class="container">
+      <h2>소개</h2>
+      <p>이 웹페이지는 HTML, CSS, JavaScript로 만들어진 정적 웹사이트입니다. 반응형 디자인을 적용하여 모바일과 데스크탑 모두에서 잘 보입니다.</p>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="section services">
+    <div class="container">
+      <h2>서비스</h2>
+      <div class="cards">
+        <div class="card">
+          <div class="card-icon">&#128187;</div>
+          <h3>웹 개발</h3>
+          <p>최신 기술을 사용한 웹 개발 서비스입니다.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">&#127912;</div>
+          <h3>UI/UX 디자인</h3>
+          <p>사용자 친화적인 인터페이스를 설계합니다.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">&#128241;</div>
+          <h3>반응형 웹</h3>
+          <p>모든 기기에서 완벽하게 동작하는 웹사이트.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section contact">
+    <div class="container">
+      <h2>연락처</h2>
+      <form id="contactForm">
+        <input type="text" id="name" placeholder="이름" required />
+        <input type="email" id="email" placeholder="이메일" required />
+        <textarea id="message" placeholder="메시지를 입력하세요" rows="5" required></textarea>
+        <button type="submit" class="btn">보내기</button>
+      </form>
+      <p id="formMsg" class="form-msg"></p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 MyWebsite. All rights reserved.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
